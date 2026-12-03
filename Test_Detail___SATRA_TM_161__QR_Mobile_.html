@@ -1,0 +1,260 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SATRA TM 161: Bennewart Flex Test — DSI SMART LAB</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4a707e8cdd2e2401===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1B365D',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D6E3FF',
+        'on-primary-container': '#001B3D',
+        'primary-hover': '#143057',
+        'accent': '#C00000',
+        'on-accent': '#FFFFFF',
+        'accent-container': '#FFEDEA',
+        'on-accent-container': '#690000',
+        'background': '#F4F6F9',
+        'on-background': '#222222',
+        'surface': '#FFFFFF',
+        'on-surface': '#222222',
+        'surface-container': '#F4F6F9',
+        'on-surface-container': '#222222',
+        'surface-container-high': '#E6E8EB',
+        'on-surface-variant': '#666666',
+        'outline': '#C4C7CA',
+        'outline-variant': '#E0E3E6',
+        'success': '#146C2E',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F4EA',
+        'on-success-container': '#0D471E',
+        'warning': '#8C5000',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF3E0',
+        'on-warning-container': '#5C3300',
+        'error': '#C00000',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#690000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col max-w-md mx-auto bg-background">
+
+    <!-- Compact Mobile QR Landing Top Bar -->
+    <header class="sticky top-0 z-30 bg-primary text-on-primary px-gutter-md h-14 flex items-center justify-between gap-gutter-sm border-b border-primary-hover">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../master-directory/Master_Test_Directory.html" aria-label="Back to Master Directory" class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-primary-hover text-on-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </a>
+        <div class="flex flex-col">
+          <span data-design-text-token="label-lg" class="font-headline text-label-lg text-on-primary leading-tight">DSI SMART LAB</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary-container">QR Machine Diagnostic</span>
+        </div>
+      </div>
+      <span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-success-container text-on-success-container">
+        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">qr_code_2</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Verified</span>
+      </span>
+    </header>
+
+    <main class="flex-1 px-gutter-md py-gutter-md flex flex-col gap-gutter-md">
+      <!-- 1. Header Card -->
+      <section class="bg-surface rounded-md border border-outline-variant p-gutter-md shadow-sm flex flex-col gap-gutter-sm">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center px-2.5 py-1 rounded-sm bg-accent text-on-accent">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">SATRA TM 161</span>
+          </span>
+          <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2.5 py-1 rounded-sm bg-primary-container text-on-primary-container tabular-nums">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">DSI-MC-001</span>
+          </span>
+        </div>
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface text-balance">
+          Bennewart Flex Test
+        </h1>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+          Category: Flexing &amp; Durability Tests
+        </p>
+      </section>
+
+      <!-- 2. Quick Summary Grid (2x2 cards) -->
+      <section aria-label="Test Summary" class="grid grid-cols-2 gap-gutter-sm items-stretch">
+        <div class="bg-surface rounded border border-outline-variant p-3 flex flex-col gap-1 h-full">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">Applicable Standard</span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface">SATRA TM 161</span>
+        </div>
+        <div class="bg-surface rounded border border-outline-variant p-3 flex flex-col gap-1 h-full">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">Testing Machine</span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Bennewart Flex Tester</span>
+        </div>
+        <div class="bg-surface rounded border border-outline-variant p-3 flex flex-col gap-1 h-full">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">Evaluation Metric</span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Cut Growth (mm)</span>
+        </div>
+        <div class="bg-surface rounded border border-outline-variant p-3 flex flex-col gap-1 h-full">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">Specimen Type</span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Soling / Outsole</span>
+        </div>
+      </section>
+
+      <!-- 4. Visual Support Slot -->
+      <section class="bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBR-ly7BoRaG-zSb0DAd-yXykub-86RUSmgGs5R5rKQ5dPvwVX-97UoRfdtPunRl_mq5xJypV3aY5w4FJNKfeYtJxAgWzykHMJUokM5QGO3gRUAOBQ7O392qOGhYNS3WUBpnxMc7GTFcp9H-XlPAVYAhjQkpqSx8Y4ffa35tM87qfF5E5fYTtF3oQs3WJYh3cRfcFbRYr2QHXBIjMuhE0Pd7ggqkJrPYsSv5NvUGq6U4H4OoR163hc60dtHCKlx7w" alt="Bennewart Flex Tester machine setup with clamped rubber outsole specimen" class="w-full h-48 object-cover" data-stitch-original-src="0c1c6deb8a6a97af===../../images/bennewart_flex_tester.jpg">
+        <div class="px-gutter-md py-2.5 bg-surface-container border-t border-outline-variant flex items-center justify-between">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Machine Setup &amp; Specimen Clamping</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">DSI-MC-001</span>
+        </div>
+      </section>
+
+      <!-- 3. Content Sections -->
+      <section class="flex flex-col gap-gutter-sm">
+        <!-- Purpose of the Test -->
+        <article class="bg-surface rounded-md border border-outline-variant p-gutter-md flex flex-col gap-1.5">
+          <header class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">target</span>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Purpose of the Test</h2>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            Determines the resistance of footwear soling materials to cut growth caused by repeated flexing during normal walking motion.
+          </p>
+        </article>
+
+        <!-- Testing Principle -->
+        <article class="bg-surface rounded-md border border-outline-variant p-gutter-md flex flex-col gap-1.5">
+          <header class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">science</span>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Testing Principle</h2>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            A rectangular sole strip with a calibrated 2.0 mm initial chisel cut is flexed repeatedly through 90 degrees over a 30 mm mandrel at 140 cycles/min.
+          </p>
+        </article>
+
+        <!-- Machine Description & Setup -->
+        <article class="bg-surface rounded-md border border-outline-variant p-gutter-md flex flex-col gap-1.5">
+          <header class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">precision_manufacturing</span>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Machine Description &amp; Setup</h2>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            Motor-driven multi-station Bennewart Flex Tester equipped with reciprocating jaws, preset digital cycle counter, and 30 mm steel flexing rollers.
+          </p>
+        </article>
+
+        <!-- Test Procedure Overview -->
+        <article class="bg-surface rounded-md border border-outline-variant p-gutter-md flex flex-col gap-2">
+          <header class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">format_list_numbered</span>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Test Procedure Overview</h2>
+          </header>
+          <ol class="list-decimal list-inside flex flex-col gap-1.5 font-body text-body-md text-on-surface-variant">
+            <li>Condition cut sole specimens at 23 °C ± 2 °C for 24 hours.</li>
+            <li>Pierce a 2.0 mm central incision using the calibrated chisel blade.</li>
+            <li>Clamp specimen in jaws with the cut centered over the mandrel.</li>
+            <li>Run 50,000 flex cycles, inspecting cut length every 10,000 cycles.</li>
+          </ol>
+        </article>
+
+        <!-- What Failure Means -->
+        <article class="bg-accent-container rounded-md border border-accent/30 p-gutter-md flex flex-col gap-1.5">
+          <header class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] text-accent" aria-hidden="true">warning</span>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-accent-container">What Failure Means</h2>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-accent-container text-pretty">
+            Cut growth exceeding 4.0 mm indicates brittle compounding or poor polymer dispersion, leading to premature sole cracking across the ball flex line.
+          </p>
+        </article>
+
+        <!-- Practical Application -->
+        <article class="bg-surface rounded-md border border-outline-variant p-gutter-md flex flex-col gap-1.5">
+          <header class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">engineering</span>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Practical Application</h2>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            Used by DSI QA engineers to approve new TPR, vulcanized rubber, and PU outsole formulations prior to mass-production molding.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <!-- Compact Mobile Footer -->
+    <footer class="bg-primary text-on-primary px-gutter-md py-gutter-md text-center">
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-primary-container">
+        DSI Smart Lab • DSI Samson Industries QA
+      </p>
+    </footer>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "DSI SMART LAB",
+  "description": "Footwear Physical Testing & Quality Assurance Information System with 47 SATRA, ISO, and DSI standard protocols and QR machine diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

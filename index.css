@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1B365D;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #D6E3FF;
+  --color-on-primary-container: #001B3D;
+  --color-primary-hover: #143057;
+
+  --color-accent: #C00000;
+  --color-on-accent: #FFFFFF;
+  --color-accent-container: #FFEDEA;
+  --color-on-accent-container: #690000;
+
+  --color-background: #F4F6F9;
+  --color-on-background: #222222;
+  --color-surface: #FFFFFF;
+  --color-on-surface: #222222;
+  --color-surface-container: #F4F6F9;
+  --color-on-surface-container: #222222;
+  --color-surface-container-high: #E6E8EB;
+  --color-on-surface-variant: #666666;
+
+  --color-outline: #C4C7CA;
+  --color-outline-variant: #E0E3E6;
+
+  --color-success: #146C2E;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #E6F4EA;
+  --color-on-success-container: #0D471E;
+
+  --color-warning: #8C5000;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FFF3E0;
+  --color-on-warning-container: #5C3300;
+
+  --color-error: #C00000;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFEDEA;
+  --color-on-error-container: #690000;
+
+  --radius-sm: 6px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+
+  --font-display: "Wix Madefor Display", sans-serif;
+  --font-headline: "Wix Madefor Display", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  --text-display-lg: 2.75rem;
+  --text-display-lg--line-height: 3.25rem;
+  --text-display-lg--letter-spacing: -0.5px;
+
+  --text-display-lg-mobile: 1.875rem;
+  --text-display-lg-mobile--line-height: 2.25rem;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+
+  --text-headline-lg: 2rem;
+  --text-headline-lg--line-height: 2.5rem;
+  --text-headline-lg--letter-spacing: -0.25px;
+
+  --text-headline-md: 1.5rem;
+  --text-headline-md--line-height: 2rem;
+
+  --text-headline-sm: 1.25rem;
+  --text-headline-sm--line-height: 1.75rem;
+
+  --text-title-lg: 1.125rem;
+  --text-title-lg--line-height: 1.625rem;
+
+  --text-title-md: 1rem;
+  --text-title-md--line-height: 1.5rem;
+
+  --text-body-lg: 1rem;
+  --text-body-lg--line-height: 1.5rem;
+
+  --text-body-md: 0.875rem;
+  --text-body-md--line-height: 1.3125rem;
+
+  --text-body-sm: 0.75rem;
+  --text-body-sm--line-height: 1.125rem;
+
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1.25rem;
+
+  --text-label-md: 0.75rem;
+  --text-label-md--line-height: 1rem;
+
+  --text-label-sm: 0.6875rem;
+  --text-label-sm--line-height: 1rem;
+
+  --text-mono-md: 0.8125rem;
+  --text-mono-md--line-height: 1.125rem;
+
+  --text-mono-sm: 0.75rem;
+  --text-mono-sm--line-height: 1rem;
+
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,319 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Master Test Directory — DSI SMART LAB</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4a707e8cdd2e2401===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1B365D',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D6E3FF',
+        'on-primary-container': '#001B3D',
+        'primary-hover': '#143057',
+        'accent': '#C00000',
+        'on-accent': '#FFFFFF',
+        'accent-container': '#FFEDEA',
+        'on-accent-container': '#690000',
+        'background': '#F4F6F9',
+        'on-background': '#222222',
+        'surface': '#FFFFFF',
+        'on-surface': '#222222',
+        'surface-container': '#F4F6F9',
+        'on-surface-container': '#222222',
+        'surface-container-high': '#E6E8EB',
+        'on-surface-variant': '#666666',
+        'outline': '#C4C7CA',
+        'outline-variant': '#E0E3E6',
+        'success': '#146C2E',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F4EA',
+        'on-success-container': '#0D471E',
+        'warning': '#8C5000',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF3E0',
+        'on-warning-container': '#5C3300',
+        'error': '#C00000',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#690000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Top Navigation Bar (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-primary text-on-primary border-b border-primary-hover shadow-sm">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <a href="../home/DSI_Smart_Lab_Home.html" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="w-9 h-9 rounded-sm bg-accent text-on-accent flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">biotech</span>
+          </span>
+          <span class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-on-primary tracking-tight leading-none">DSI SMART LAB</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary-container">Scan, Learn &amp; Discover</span>
+          </span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="../home/DSI_Smart_Lab_Home.html" data-design-text-token="label-lg" class="font-label text-label-lg text-primary-container hover:text-on-primary transition-colors duration-state-change">Home</a>
+          <a href="../home/DSI_Smart_Lab_Home.html" data-design-text-token="label-lg" class="font-label text-label-lg text-primary-container hover:text-on-primary transition-colors duration-state-change">Testing Categories</a>
+          <a href="Master_Test_Directory.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary border-b-2 border-accent pb-1">Master Test Directory</a>
+          <a href="../home/DSI_Smart_Lab_Home.html#about-lab" data-design-text-token="label-lg" class="font-label text-label-lg text-primary-container hover:text-on-primary transition-colors duration-state-change">About Laboratory</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../test-detail/Test_Detail_QR_Mobile.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded bg-accent text-on-accent hover:opacity-90 transition-opacity duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">qr_code_scanner</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">QR Sample View</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+      <!-- Page Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+        <div class="flex flex-col gap-1">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Master Test Directory</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Complete inventory of standardized SATRA, ISO, and DSI custom footwear testing equipment.</p>
+        </div>
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-sm bg-surface border border-outline-variant">
+          <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+          <span id="method-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">Showing 47 of 47 Methods</span>
+        </div>
+      </div>
+
+      <!-- Search & Category Pill Filters -->
+      <div class="bg-surface rounded-md border border-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+        <div class="relative flex items-center">
+          <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3 pointer-events-none">search</span>
+          <input id="dir-search" type="search" placeholder="Filter by standard code (e.g. TM 161, ISO 4649), Machine ID (DSI-MC-001), or keyword..." class="w-full pl-10 pr-4 py-2.5 rounded bg-background text-on-surface border border-outline focus:border-primary focus:ring-1 focus:ring-primary font-body text-body-md placeholder:text-on-surface-variant">
+        </div>
+        <div id="category-pills" class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter by testing category">
+          <button type="button" data-cat="All" class="cat-pill px-3 py-1.5 rounded-full font-label text-label-md bg-primary text-on-primary transition-colors duration-state-change">All (47)</button>
+          <button type="button" data-cat="Flexing &amp; Durability" class="cat-pill px-3 py-1.5 rounded-full font-label text-label-md bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Flexing &amp; Durability (5)</button>
+          <button type="button" data-cat="Abrasion &amp; Rubbing" class="cat-pill px-3 py-1.5 rounded-full font-label text-label-md bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Abrasion &amp; Rubbing (5)</button>
+          <button type="button" data-cat="Tensile &amp; Strength" class="cat-pill px-3 py-1.5 rounded-full font-label text-label-md bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Tensile &amp; Strength (8)</button>
+          <button type="button" data-cat="Adhesion &amp; Bonding" class="cat-pill px-3 py-1.5 rounded-full font-label text-label-md bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Adhesion &amp; Bonding (5)</button>
+          <button type="button" data-cat="Footwear Components" class="cat-pill px-3 py-1.5 rounded-full font-label text-label-md bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Footwear Components (5)</button>
+          <button type="button" data-cat="Material &amp; Aging" class="cat-pill px-3 py-1.5 rounded-full font-label text-label-md bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Material &amp; Aging (19)</button>
+        </div>
+      </div>
+
+      <!-- Data Table -->
+      <div data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="bg-surface rounded-md border border-outline-variant overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-surface-container border-b border-outline-variant">
+              <tr>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-on-surface-variant uppercase">Machine ID</th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-on-surface-variant uppercase">Test Name &amp; Apparatus</th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-on-surface-variant uppercase">Standard Number</th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-on-surface-variant uppercase">Category</th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-on-surface-variant uppercase text-right">Quick View</th>
+              </tr>
+            </thead>
+            <tbody id="directory-tbody" class="divide-y divide-outline-variant"></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer UI (Shell Parity) -->
+    <footer class="bg-primary text-on-primary border-t border-primary-hover">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-md">
+        <div data-design-text-token="body-sm" class="font-body text-body-sm text-primary-container">
+          DSI Smart Lab | Footwear Testing &amp; Quality Assurance Information System
+        </div>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="Master_Test_Directory.html" data-design-text-token="label-md" class="font-label text-label-md text-on-primary hover:underline">Standards (SATRA / ISO)</a>
+          <a href="Master_Test_Directory.html" data-design-text-token="label-md" class="font-label text-label-md text-on-primary hover:underline">Master Directory</a>
+        </div>
+        <div data-design-text-token="body-sm" class="font-body text-body-sm text-primary-container">
+          Copyright © DSI Samson Industries. All Rights Reserved.
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    var methods = [
+      // Category 1: Flexing & Durability (5)
+      { id: 'DSI-MC-001', name: 'Bennewart Flex Test', machine: 'Bennewart Flex Tester', std: 'SATRA TM 161', cat: 'Flexing & Durability' },
+      { id: 'DSI-MC-002', name: 'Whole Shoe Flexing & Water Resistance', machine: 'Whole Shoe Flexing Tester', std: 'SATRA TM 92 / TM 375', cat: 'Flexing & Durability' },
+      { id: 'DSI-MC-003', name: 'Vamp Flexing Test', machine: 'Bally / Vamp Flexer', std: 'SATRA TM 25', cat: 'Flexing & Durability' },
+      { id: 'DSI-MC-004', name: 'Flexing Resistance of Upper Materials', machine: 'Bally Flexometer', std: 'SATRA TM 55', cat: 'Flexing & Durability' },
+      { id: 'DSI-MC-005', name: 'Ross Flex Test (Cut Growth)', machine: 'Ross Flex Tester', std: 'SATRA TM 60', cat: 'Flexing & Durability' },
+      // Category 2: Abrasion & Rubbing (5)
+      { id: 'DSI-MC-006', name: 'Abrasion Resistance (Martindale)', machine: 'Martindale Abrasion Tester', std: 'SATRA TM 31 / TM 174', cat: 'Abrasion & Rubbing' },
+      { id: 'DSI-MC-007', name: 'Abrasion Resistance (Rotary Drum)', machine: 'Rotary Drum Abrasion Tester', std: 'ISO 4649 / SATRA TM 174', cat: 'Abrasion & Rubbing' },
+      { id: 'DSI-MC-008', name: 'Colour Fastness to Circular Rubbing', machine: 'Rotary Rub Fastness Tester', std: 'SATRA TM 8', cat: 'Abrasion & Rubbing' },
+      { id: 'DSI-MC-009', name: 'Colour Fastness to Rubbing (Crockmeter)', machine: 'Crockmeter Tester', std: 'SATRA TM 167', cat: 'Abrasion & Rubbing' },
+      { id: 'DSI-MC-010', name: 'Hardness of Rubber, PU & Plastics', machine: 'Durometer Shore A/D', std: 'SATRA TM 205', cat: 'Abrasion & Rubbing' },
+      // Category 3: Tensile & Strength (8)
+      { id: 'DSI-MC-011', name: 'Tensile Properties of Insole Materials', machine: 'Universal Tensile Tester', std: 'SATRA TM 2', cat: 'Tensile & Strength' },
+      { id: 'DSI-MC-012', name: 'Breaking Strength & Extension', machine: 'Tensile Testing Machine', std: 'SATRA TM 29 / ISO 37', cat: 'Tensile & Strength' },
+      { id: 'DSI-MC-013', name: 'Tear Strength (Trouser Leg Method)', machine: 'Tensile Test Machine', std: 'SATRA TM 30 / BS ISO 34-1', cat: 'Tensile & Strength' },
+      { id: 'DSI-MC-014', name: 'Tensile Strength & Extension of Leather', machine: 'Tensile Tester', std: 'SATRA TM 43', cat: 'Tensile & Strength' },
+      { id: 'DSI-MC-015', name: 'Tear Strength (Baumann Method)', machine: 'Tensile Test Machine', std: 'SATRA TM 162', cat: 'Tensile & Strength' },
+      { id: 'DSI-MC-016', name: 'Breaking Force of Shoe Laces', machine: 'Lace Tensile Tester', std: 'SATRA TM 94', cat: 'Tensile & Strength' },
+      { id: 'DSI-MC-017', name: 'Useful Extension Limit of Elastics', machine: 'Elastic Extension Tester', std: 'SATRA TM 102', cat: 'Tensile & Strength' },
+      { id: 'DSI-MC-018', name: 'Resistance of Elastic Materials', machine: 'Elastic Resistance Tester', std: 'SATRA TM 103', cat: 'Tensile & Strength' },
+      // Category 4: Adhesion & Bonding (5)
+      { id: 'DSI-MC-019', name: 'Peel Strength of Adhesive Bonds', machine: 'Peel Strength Tester', std: 'SATRA TM 401', cat: 'Adhesion & Bonding' },
+      { id: 'DSI-MC-020', name: 'Bonded Assembly Preparation', machine: 'Adhesion Test Prep Apparatus', std: 'SATRA TM 402 / TM 402A', cat: 'Adhesion & Bonding' },
+      { id: 'DSI-MC-021', name: 'Rapid Sole Adhesion Test', machine: 'Sole Adhesion Tester', std: 'SATRA TM 404', cat: 'Adhesion & Bonding' },
+      { id: 'DSI-MC-022', name: 'Adhesion Strength of Coatings', machine: 'Coating Adhesion Tester', std: 'SATRA TM 410', cat: 'Adhesion & Bonding' },
+      { id: 'DSI-MC-023', name: 'Upper-to-Sole Adhesion Strength', machine: 'Sole Adhesion Machine', std: 'ISO 17708 / SATRA TM 411', cat: 'Adhesion & Bonding' },
+      // Category 5: Footwear Components (5)
+      { id: 'DSI-MC-024', name: 'Sandal Toe Post Attachment Strength', machine: 'Toe Post Strength Tester', std: 'SATRA TM 118', cat: 'Footwear Components' },
+      { id: 'DSI-MC-025', name: 'Strap & Nailed Upper Attachment Strength', machine: 'Strap Attachment Tester', std: 'SATRA TM 120', cat: 'Footwear Components' },
+      { id: 'DSI-MC-026', name: 'Touch & Close Fastener Closure Strength', machine: 'Fastener Strength Tester', std: 'SATRA TM 123', cat: 'Footwear Components' },
+      { id: 'DSI-MC-027', name: 'Attachment Strength of Eyelets', machine: 'Eyelet Pull-Off Tester', std: 'SATRA TM 150', cat: 'Footwear Components' },
+      { id: 'DSI-MC-028', name: 'Buckle & Strap Attachment Strength', machine: 'Buckle Attachment Tester', std: 'SATRA TM 181', cat: 'Footwear Components' },
+      // Category 6: Material & Aging (19)
+      { id: 'DSI-MC-029', name: 'Thickness of Leather & Insole Materials', machine: 'Dial Thickness Gauge', std: 'SATRA TM 1', cat: 'Material & Aging' },
+      { id: 'DSI-MC-030', name: 'Mass Per Unit Area', machine: 'Precision Balance & Area Cutter', std: 'SATRA TM 28', cat: 'Material & Aging' },
+      { id: 'DSI-MC-031', name: 'Compression Set (Constant Stress)', machine: 'Compression Set Rig', std: 'SATRA TM 64', cat: 'Material & Aging' },
+      { id: 'DSI-MC-032', name: 'Density of Cellular Materials', machine: 'Density Balance Apparatus', std: 'SATRA TM 68', cat: 'Material & Aging' },
+      { id: 'DSI-MC-033', name: 'Polyurethane Hydrolysis Resistance', machine: 'Humidity & Hydrolysis Chamber', std: 'SATRA TM 328', cat: 'Material & Aging' },
+      { id: 'DSI-MC-034', name: 'Distinguishing Polyurethane Types', machine: 'Chemical Identification Kit', std: 'SATRA TM 352', cat: 'Material & Aging' },
+      { id: 'DSI-MC-035', name: 'Bloom Formation (Accelerated Aging)', machine: 'Accelerated Aging Oven', std: 'SATRA TM 361', cat: 'Material & Aging' },
+      { id: 'DSI-MC-036', name: 'Water Penetration & Absorption', machine: 'Maeser Water Penetration Tester', std: 'SATRA TM 14', cat: 'Material & Aging' },
+      { id: 'DSI-MC-037', name: 'Lastometer Ball Burst Test', machine: 'Lastometer Apparatus', std: 'SATRA TM 24', cat: 'Material & Aging' },
+      { id: 'DSI-MC-038', name: 'Heat Resistance of Soling Materials', machine: 'Hot Contact Oven', std: 'SATRA TM 47', cat: 'Material & Aging' },
+      { id: 'DSI-MC-039', name: 'Dynamic Impact Cushioning', machine: 'Impact Resilience Rig', std: 'SATRA TM 70', cat: 'Material & Aging' },
+      { id: 'DSI-MC-040', name: 'Compression Energy Absorption', machine: 'Compression Fatigue Rig', std: 'SATRA TM 74', cat: 'Material & Aging' },
+      { id: 'DSI-MC-041', name: 'Stitch Tear Resistance', machine: 'Universal Tensile Fixture', std: 'SATRA TM 101', cat: 'Material & Aging' },
+      { id: 'DSI-MC-042', name: 'Slip Resistance (Whole Shoe)', machine: 'STM 603 Slip Tester', std: 'SATRA TM 144', cat: 'Material & Aging' },
+      { id: 'DSI-MC-043', name: 'Dimensional Stability to Heat', machine: 'Thermal Conditioning Oven', std: 'SATRA TM 141', cat: 'Material & Aging' },
+      { id: 'DSI-MC-044', name: 'Flexing in Sub-Zero Conditions', machine: 'Cold Flex Chamber', std: 'SATRA TM 233', cat: 'Material & Aging' },
+      { id: 'DSI-MC-045', name: 'Heat Activation of Adhesives', machine: 'IR Activation Unit', std: 'SATRA TM 409', cat: 'Material & Aging' },
+      { id: 'DSI-MC-046', name: 'Peel Strength at Elevated Temp', machine: 'Thermal Peel Chamber', std: 'SATRA TM 411', cat: 'Material & Aging' },
+      { id: 'DSI-MC-047', name: 'Standard Lab Conditioning', machine: 'Climate Control Chamber', std: 'ISO 18454 / DSI-CAL-01', cat: 'Material & Aging' }
+    ];
+
+    var activeCat = 'All';
+    var tbody = document.getElementById('directory-tbody');
+    var searchEl = document.getElementById('dir-search');
+    var countEl = document.getElementById('method-count');
+    var pills = document.querySelectorAll('.cat-pill');
+
+    function renderTable() {
+      var q = searchEl ? searchEl.value.trim().toLowerCase() : '';
+      var filtered = methods.filter(function (m) {
+        var catMatch = activeCat === 'All' || m.cat === activeCat;
+        var textMatch = !q ||
+          m.id.toLowerCase().indexOf(q) !== -1 ||
+          m.name.toLowerCase().indexOf(q) !== -1 ||
+          m.machine.toLowerCase().indexOf(q) !== -1 ||
+          m.std.toLowerCase().indexOf(q) !== -1 ||
+          m.cat.toLowerCase().indexOf(q) !== -1;
+        return catMatch && textMatch;
+      });
+
+      if (countEl) countEl.textContent = 'Showing ' + filtered.length + ' of ' + methods.length + ' Methods';
+      if (!tbody) return;
+
+      if (filtered.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="5" class="px-gutter-md py-8 text-center font-body text-body-md text-on-surface-variant">No laboratory methods match your current search or category filter.</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(function (m) {
+        return '<tr class="hover:bg-surface-container transition-colors duration-state-change">' +
+          '<td class="px-gutter-md py-3.5 tabular-nums whitespace-nowrap"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">' + m.id + '</span></td>' +
+          '<td class="px-gutter-md py-3.5"><div data-design-text-token="title-md" class="font-title text-title-md text-on-surface">' + m.name + '</div><div data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">' + m.machine + '</div></td>' +
+          '<td class="px-gutter-md py-3.5 whitespace-nowrap"><span data-design-text-token="mono-sm" class="inline-flex items-center px-2 py-0.5 rounded-sm bg-accent-container text-on-accent-container font-mono text-mono-sm">' + m.std + '</span></td>' +
+          '<td class="px-gutter-md py-3.5"><span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">' + m.cat + '</span></td>' +
+          '<td class="px-gutter-md py-3.5 text-right whitespace-nowrap"><a href="../test-detail/Test_Detail_QR_Mobile.html" data-design-text-token="label-lg" class="inline-flex items-center gap-1 font-label text-label-lg text-primary hover:underline"><span>Quick View</span><span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span></a></td>' +
+          '</tr>';
+      }).join('');
+    }
+
+    pills.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        activeCat = btn.getAttribute('data-cat');
+        pills.forEach(function (p) {
+          p.className = 'cat-pill px-3 py-1.5 rounded-full font-label text-label-md bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors duration-state-change';
+        });
+        btn.className = 'cat-pill px-3 py-1.5 rounded-full font-label text-label-md bg-primary text-on-primary transition-colors duration-state-change';
+        renderTable();
+      });
+    });
+
+    if (searchEl) searchEl.addEventListener('input', renderTable);
+    renderTable();
+  </script>
+
+
+</body></html>

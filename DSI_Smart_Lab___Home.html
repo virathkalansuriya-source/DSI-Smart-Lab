@@ -1,0 +1,488 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DSI SMART LAB — Footwear Testing &amp; Quality Assurance Information Centre</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4a707e8cdd2e2401===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1B365D',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D6E3FF',
+        'on-primary-container': '#001B3D',
+        'primary-hover': '#143057',
+        'accent': '#C00000',
+        'on-accent': '#FFFFFF',
+        'accent-container': '#FFEDEA',
+        'on-accent-container': '#690000',
+        'background': '#F4F6F9',
+        'on-background': '#222222',
+        'surface': '#FFFFFF',
+        'on-surface': '#222222',
+        'surface-container': '#F4F6F9',
+        'on-surface-container': '#222222',
+        'surface-container-high': '#E6E8EB',
+        'on-surface-variant': '#666666',
+        'outline': '#C4C7CA',
+        'outline-variant': '#E0E3E6',
+        'success': '#146C2E',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F4EA',
+        'on-success-container': '#0D471E',
+        'warning': '#8C5000',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF3E0',
+        'on-warning-container': '#5C3300',
+        'error': '#C00000',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#690000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Top Navigation Bar -->
+    <header class="sticky top-0 z-30 bg-primary text-on-primary border-b border-primary-hover shadow-sm">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <a href="DSI_Smart_Lab_Home.html" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="w-9 h-9 rounded-sm bg-accent text-on-accent flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">biotech</span>
+          </span>
+          <span class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-on-primary tracking-tight leading-none">DSI SMART LAB</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary-container">Scan, Learn &amp; Discover</span>
+          </span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="DSI_Smart_Lab_Home.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary border-b-2 border-accent pb-1">Home</a>
+
+          <!-- Testing Categories Dropdown -->
+          <div class="relative group">
+            <button type="button" aria-expanded="false" aria-haspopup="true" onclick="toggleDropdown()" class="inline-flex items-center gap-1 font-label text-label-lg text-primary-container hover:text-on-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Testing Categories</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="categories-dropdown" class="hidden group-hover:block absolute left-0 top-full pt-2 w-72 z-40">
+              <div class="bg-surface text-on-surface rounded-md border border-outline-variant shadow-lg py-2 flex flex-col">
+                <a href="../master-directory/Master_Test_Directory.html?cat=Flexing" class="px-gutter-md py-2 hover:bg-surface-container font-body text-body-md text-on-surface flex items-center justify-between">
+                  <span>Flexing &amp; Durability</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant">05</span>
+                </a>
+                <a href="../master-directory/Master_Test_Directory.html?cat=Abrasion" class="px-gutter-md py-2 hover:bg-surface-container font-body text-body-md text-on-surface flex items-center justify-between">
+                  <span>Abrasion &amp; Rubbing</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant">05</span>
+                </a>
+                <a href="../master-directory/Master_Test_Directory.html?cat=Tensile" class="px-gutter-md py-2 hover:bg-surface-container font-body text-body-md text-on-surface flex items-center justify-between">
+                  <span>Tensile &amp; Strength</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant">08</span>
+                </a>
+                <a href="../master-directory/Master_Test_Directory.html?cat=Adhesion" class="px-gutter-md py-2 hover:bg-surface-container font-body text-body-md text-on-surface flex items-center justify-between">
+                  <span>Adhesion &amp; Bonding</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant">05</span>
+                </a>
+                <a href="../master-directory/Master_Test_Directory.html?cat=Components" class="px-gutter-md py-2 hover:bg-surface-container font-body text-body-md text-on-surface flex items-center justify-between">
+                  <span>Footwear Components</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant">05</span>
+                </a>
+                <a href="../master-directory/Master_Test_Directory.html?cat=Aging" class="px-gutter-md py-2 hover:bg-surface-container font-body text-body-md text-on-surface flex items-center justify-between">
+                  <span>Material &amp; Environmental Aging</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant">19</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="../master-directory/Master_Test_Directory.html" data-design-text-token="label-lg" class="font-label text-label-lg text-primary-container hover:text-on-primary transition-colors duration-state-change">Master Test Directory</a>
+          <a href="#about-lab" data-design-text-token="label-lg" class="font-label text-label-lg text-primary-container hover:text-on-primary transition-colors duration-state-change">About Laboratory</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../test-detail/Test_Detail_QR_Mobile.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded bg-accent text-on-accent hover:opacity-90 transition-opacity duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">qr_code_scanner</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">QR Sample View</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Header -->
+      <section class="bg-primary text-on-primary border-b border-primary-hover">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-12 md:py-16 flex flex-col gap-gutter-lg">
+          <div class="max-w-3xl flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center px-2.5 py-1 rounded-sm bg-accent text-on-accent">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">ISO / SATRA ACCREDITED</span>
+              </span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-primary-container">DSI Samson Industries QA</span>
+            </div>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-primary text-balance">
+              DSI SMART LAB
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-primary-container text-pretty max-w-2xl">
+              Footwear Physical Testing &amp; Quality Assurance Information System. Instant standard references, machine diagnostics, and failure analysis for laboratory engineers.
+            </p>
+          </div>
+
+          <!-- Quick Search Input Bar -->
+          <div class="max-w-2xl relative">
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined text-[22px] text-on-surface-variant absolute left-3.5 pointer-events-none">search</span>
+                <input id="hero-search" type="search" aria-label="Search by SATRA TM, ISO standard, test name, or machine name" placeholder="Search by SATRA TM, ISO standard, test name, or machine name..." class="w-full pl-11 pr-32 py-3.5 rounded bg-surface text-on-surface border border-outline focus:border-accent focus:ring-2 focus:ring-accent font-body text-body-md placeholder:text-on-surface-variant">
+                <a href="../master-directory/Master_Test_Directory.html" class="absolute right-2 px-gutter-md py-2 rounded-sm bg-primary text-on-primary hover:bg-primary-hover font-label text-label-md transition-colors duration-state-change">
+                  Browse All 47
+                </a>
+              </div>
+            </label>
+            <div id="hero-search-results" class="hidden absolute left-0 right-0 top-full mt-2 bg-surface text-on-surface rounded-md border border-outline-variant shadow-lg z-20 divide-y divide-outline-variant max-h-72 overflow-y-auto"></div>
+          </div>
+
+          <!-- Quick Stats Banner -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-sm">
+            <div class="bg-primary-hover rounded border border-primary-container/20 px-gutter-md py-3.5 flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[24px] text-primary-container" aria-hidden="true">fact_check</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-primary tabular-nums">47 Standardized Testing Methods</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-primary-container">Physical, Chemical &amp; Component QA</span>
+              </div>
+            </div>
+            <div class="bg-primary-hover rounded border border-primary-container/20 px-gutter-md py-3.5 flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[24px] text-primary-container" aria-hidden="true">verified</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-primary">SATRA &amp; ISO Compliant</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-primary-container">Calibrated International Protocols</span>
+              </div>
+            </div>
+            <div class="bg-primary-hover rounded border border-primary-container/20 px-gutter-md py-3.5 flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[24px] text-primary-container" aria-hidden="true">qr_code_2</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-primary">Instant QR Machine Diagnostics</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-primary-container">Mobile-Ready Floor Reference</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Category Grid (6 Visual Card Tiles) -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-lg">
+          <div class="flex flex-col gap-1">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Testing Categories</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Select a testing discipline to filter laboratory machines and SATRA/ISO protocols.</p>
+          </div>
+          <a href="../master-directory/Master_Test_Directory.html" data-design-text-token="label-lg" class="inline-flex items-center gap-1 font-label text-label-lg text-primary hover:underline">
+            <span>View Full Directory</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
+          <!-- Category 1 -->
+          <a href="../master-directory/Master_Test_Directory.html?cat=Flexing" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface rounded-md border border-outline-variant p-gutter-lg hover:border-primary transition-colors duration-state-change flex flex-col justify-between gap-gutter-md h-full">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-primary-container text-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">rebase_edit</span>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">05 Methods</span>
+            </header>
+            <div class="flex flex-col gap-1">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-primary">Flexing &amp; Durability Tests</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Bennewart, Ross Flex, Vamp &amp; Whole Shoe flexing fatigue resistance.</p>
+            </div>
+          </a>
+
+          <!-- Category 2 -->
+          <a href="../master-directory/Master_Test_Directory.html?cat=Abrasion" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface rounded-md border border-outline-variant p-gutter-lg hover:border-primary transition-colors duration-state-change flex flex-col justify-between gap-gutter-md h-full">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-primary-container text-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">texture</span>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">05 Methods</span>
+            </header>
+            <div class="flex flex-col gap-1">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-primary">Abrasion, Rubbing &amp; Hardness</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Martindale, Rotary Drum ISO 4649, Crockmeter colour fastness &amp; Shore A/D.</p>
+            </div>
+          </a>
+
+          <!-- Category 3 -->
+          <a href="../master-directory/Master_Test_Directory.html?cat=Tensile" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface rounded-md border border-outline-variant p-gutter-lg hover:border-primary transition-colors duration-state-change flex flex-col justify-between gap-gutter-md h-full">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-primary-container text-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">straighten</span>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">08 Methods</span>
+            </header>
+            <div class="flex flex-col gap-1">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-primary">Tensile, Tear &amp; Extension</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Breaking strength, Trouser &amp; Baumann tear, leather, laces &amp; elastics.</p>
+            </div>
+          </a>
+
+          <!-- Category 4 -->
+          <a href="../master-directory/Master_Test_Directory.html?cat=Adhesion" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface rounded-md border border-outline-variant p-gutter-lg hover:border-primary transition-colors duration-state-change flex flex-col justify-between gap-gutter-md h-full">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-primary-container text-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">layers</span>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">05 Methods</span>
+            </header>
+            <div class="flex flex-col gap-1">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-primary">Adhesion, Peel &amp; Bonding</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Sole adhesion TM 404, upper-to-sole ISO 17708, peel &amp; coating bonds.</p>
+            </div>
+          </a>
+
+          <!-- Category 5 -->
+          <a href="../master-directory/Master_Test_Directory.html?cat=Components" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface rounded-md border border-outline-variant p-gutter-lg hover:border-primary transition-colors duration-state-change flex flex-col justify-between gap-gutter-md h-full">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-primary-container text-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">hardware</span>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">05 Methods</span>
+            </header>
+            <div class="flex flex-col gap-1">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-primary">Component &amp; Attachment</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Sandal toe posts, straps, touch-and-close fasteners, eyelets &amp; buckles.</p>
+            </div>
+          </a>
+
+          <!-- Category 6 -->
+          <a href="../master-directory/Master_Test_Directory.html?cat=Aging" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface rounded-md border border-outline-variant p-gutter-lg hover:border-primary transition-colors duration-state-change flex flex-col justify-between gap-gutter-md h-full">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-primary-container text-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">science</span>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">19 Methods</span>
+            </header>
+            <div class="flex flex-col gap-1">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-primary">Material Density, Aging &amp; Chemical</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">PU hydrolysis, bloom aging, density, compression set &amp; DSI custom methods.</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Recent & Key Tests Section -->
+      <section class="bg-surface border-t border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+          <div class="flex flex-col gap-1 mb-gutter-lg">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Recent &amp; Key Tests</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Direct access to high-frequency production QA protocols and QR machine sheets.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+            <!-- Key Test 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-background rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <header class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-2 py-0.5 rounded-sm bg-accent text-on-accent">SATRA TM 161</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">DSI-MC-001</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Bennewart Flex Test</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Evaluates cut-growth resistance of rubber, PU, and TR soling materials under 90-degree cyclic flexing.
+              </p>
+              <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Bennewart Flex Tester</span>
+                <a href="../test-detail/Test_Detail_QR_Mobile.html" data-design-text-token="label-lg" class="font-label text-label-lg text-primary hover:underline">Open Protocol</a>
+              </footer>
+            </article>
+
+            <!-- Key Test 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-background rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <header class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-2 py-0.5 rounded-sm bg-accent text-on-accent">SATRA TM 92 / TM 375</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">DSI-MC-002</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Whole Shoe Flexing &amp; Water Resistance</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Assesses finished footwear upper-to-sole integrity and water ingress under simulated walking cycles.
+              </p>
+              <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Whole Shoe Flexing Tester</span>
+                <a href="../test-detail/Test_Detail_QR_Mobile.html" data-design-text-token="label-lg" class="font-label text-label-lg text-primary hover:underline">Open Protocol</a>
+              </footer>
+            </article>
+
+            <!-- Key Test 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-background rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <header class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-2 py-0.5 rounded-sm bg-accent text-on-accent">SATRA TM 404</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">DSI-MC-021</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Rapid Sole Adhesion Test</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Measures toe and heel bond strength on finished footwear to prevent premature sole delamination in wear.
+              </p>
+              <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Sole Adhesion Tester</span>
+                <a href="../test-detail/Test_Detail_QR_Mobile.html" data-design-text-token="label-lg" class="font-label text-label-lg text-primary hover:underline">Open Protocol</a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Laboratory Section -->
+      <section id="about-lab" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="bg-surface rounded-md border border-outline-variant p-gutter-lg md:p-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-center">
+          <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">About DSI Smart Lab</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty">
+              DSI Smart Lab bridges physical footwear testing equipment with instant digital quality assurance knowledge. Every calibrated testing machine carries a QR tag linking directly to its operating principle, specimen preparation, and failure-mode diagnostics.
+            </p>
+          </div>
+          <div class="flex md:justify-end">
+            <a href="../master-directory/Master_Test_Directory.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Open Master Directory</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer UI -->
+    <footer class="bg-primary text-on-primary border-t border-primary-hover">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-md">
+        <div data-design-text-token="body-sm" class="font-body text-body-sm text-primary-container">
+          DSI Smart Lab | Footwear Testing &amp; Quality Assurance Information System
+        </div>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="../master-directory/Master_Test_Directory.html" data-design-text-token="label-md" class="font-label text-label-md text-on-primary hover:underline">Standards (SATRA / ISO)</a>
+          <a href="../master-directory/Master_Test_Directory.html" data-design-text-token="label-md" class="font-label text-label-md text-on-primary hover:underline">Master Directory</a>
+        </div>
+        <div data-design-text-token="body-sm" class="font-body text-body-sm text-primary-container">
+          Copyright © DSI Samson Industries. All Rights Reserved.
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function toggleDropdown() {
+      var dd = document.getElementById('categories-dropdown');
+      if (dd) dd.classList.toggle('hidden');
+    }
+
+    var quickTests = [
+      { id: 'DSI-MC-001', name: 'Bennewart Flex Test', std: 'SATRA TM 161', machine: 'Bennewart Flex Tester' },
+      { id: 'DSI-MC-002', name: 'Whole Shoe Flexing & Water Resistance', std: 'SATRA TM 92 / TM 375', machine: 'Whole Shoe Flexing Tester' },
+      { id: 'DSI-MC-003', name: 'Vamp Flexing Test', std: 'SATRA TM 25', machine: 'Bally / Vamp Flexer' },
+      { id: 'DSI-MC-006', name: 'Abrasion Resistance (Martindale)', std: 'SATRA TM 31 / TM 174', machine: 'Martindale Abrasion Tester' },
+      { id: 'DSI-MC-007', name: 'Abrasion Resistance', std: 'ISO 4649 / SATRA TM 174', machine: 'Rotary Drum Abrasion Tester' },
+      { id: 'DSI-MC-012', name: 'Breaking Strength & Extension', std: 'SATRA TM 29 / ISO 37', machine: 'Tensile Testing Machine' },
+      { id: 'DSI-MC-021', name: 'Rapid Sole Adhesion Test', std: 'SATRA TM 404', machine: 'Sole Adhesion Tester' },
+      { id: 'DSI-MC-023', name: 'Upper-to-Sole Adhesion Strength', std: 'ISO 17708 / SATRA TM 411', machine: 'Sole Adhesion Machine' }
+    ];
+
+    var searchInput = document.getElementById('hero-search');
+    var resultsBox = document.getElementById('hero-search-results');
+    if (searchInput && resultsBox) {
+      searchInput.addEventListener('input', function () {
+        var q = searchInput.value.trim().toLowerCase();
+        if (!q) {
+          resultsBox.classList.add('hidden');
+          resultsBox.innerHTML = '';
+          return;
+        }
+        var matches = quickTests.filter(function (t) {
+          return t.name.toLowerCase().indexOf(q) !== -1 ||
+                 t.std.toLowerCase().indexOf(q) !== -1 ||
+                 t.machine.toLowerCase().indexOf(q) !== -1 ||
+                 t.id.toLowerCase().indexOf(q) !== -1;
+        });
+        if (matches.length === 0) {
+          resultsBox.innerHTML = '<div class="px-gutter-md py-3 font-body text-body-md text-on-surface-variant">No direct match in quick preview — <a href="../master-directory/Master_Test_Directory.html" class="text-primary underline">search all 47 methods</a>.</div>';
+        } else {
+          resultsBox.innerHTML = matches.map(function (t) {
+            return '<a href="../test-detail/Test_Detail_QR_Mobile.html" class="px-gutter-md py-3 hover:bg-surface-container flex items-center justify-between gap-2">' +
+              '<div><div class="font-title text-title-md text-on-surface">' + t.name + '</div><div class="font-body text-body-sm text-on-surface-variant">' + t.machine + '</div></div>' +
+              '<span class="font-mono text-mono-sm text-accent shrink-0">' + t.std + '</span>' +
+              '</a>';
+          }).join('');
+        }
+        resultsBox.classList.remove('hidden');
+      });
+    }
+  </script>
+
+
+</body></html>
